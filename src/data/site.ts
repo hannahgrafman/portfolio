@@ -50,7 +50,7 @@ export const site = {
         "role": "Social Media Coordinator",
         "location": "La Jolla, CA",
         "highlights": [
-            "Create growth strategies that grew Instagram from 13k to 20k followers while maintaining 150k average views.",
+            "Create growth strategies that grew Instagram from 13k to 21k followers while maintaining 150k average views.",
             "Produce engaging videos and photos to showcase highlights of a 28-member team across social media platforms.",
             "Collaborate with UCSD sports and coaches to coordinate and continuously improve social media strategies."
         ]
