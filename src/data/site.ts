@@ -51,9 +51,11 @@ export const site = {
         "role": "Social Media Coordinator",
         "location": "La Jolla, CA",
         "highlights": [
-            "Create growth strategies that grew Instagram from 13k to 21k followers while maintaining 150k average views.",
-            "Produce engaging videos and photos to showcase highlights of a 28-member team across social media platforms.",
-            "Collaborate with UCSD sports and coaches to coordinate and continuously improve social media strategies."
+            "Create growth-strategies driving Instagram to grow from **13k** to **21k** followers; maintaining **150K** average views",
+            "Produce engaging videos and photos to showcase highlights of a **28**-member team across social media platforms",
+            "Collaborate with UCSD sports and coaches to coordinate and continuously improve social media strategies",
+            "Utilize Lightroom and Premiere Pro to edit self-shot content for team",
+            "Creating ~**100** pieces of media per week"
         ]
     }
 ] satisfies Experience[],
