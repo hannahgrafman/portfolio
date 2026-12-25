@@ -55,7 +55,6 @@ export default function Home() {
             <EditorialImage src={photos[0].src} alt={photos[0].alt} sizes="(max-width: 700px) 90vw, 600px" />
             <div className="work-card-heading"><h3>Through my lens</h3><ArrowUpRight size={24} /></div>
             <p>Softball action, team moments, and portraits that celebrate milestones.</p>
-            <span className="discipline">Sports Photography / Posed Shots</span>
             
           </Link>
         </article>
