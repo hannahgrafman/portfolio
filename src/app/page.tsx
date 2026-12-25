@@ -47,7 +47,6 @@ export default function Home() {
             <EditorialImage src={c.image} alt={c.alt} sizes="(max-width: 700px) 90vw, 600px" />
             <div className="work-card-heading"><h3>{c.title}</h3><ArrowUpRight size={24} /></div>
             <p>{c.overview}</p>
-            <span className="discipline">{c.category}</span>
           </Link>
         </article>)}
         <article className="featured-entry">
