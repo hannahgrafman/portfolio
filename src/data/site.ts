@@ -39,10 +39,11 @@ export const site = {
         "role": "Made to Order Sales Associate",
         "location": "La Jolla, CA",
         "highlights": [
-            "Serve as liaison between organizations and production companies to produce bulk orders of customized merchandise.",
-            "Manage and track $60,000 worth of merchandise orders across platforms like Wave and Outlook.",
-            "Provide attentive, customer-focused service by accommodating special requests and attending to clients."
-        ]
+            "Manage **20**+ custom orders from intake to final delivery, coordinating with production and design teams to resolve time conflicts and communicate project updates to clients, maintaining a consistent **100%** on-time fulfillment rate",
+            "Manage and track **60K** dollars worth of merchandise orders across platforms like Wave, **Outlook**, and Shopify",
+            "Deliver attentive customer service and accommodate special requests, achieving an **80%** client loyalty rate",
+            "Leverage market research, data analysis, and strategic budgeting to reduce client costs by an average of **30%**"
+]
     },
     {
         "year": "September 2025 – Present",
