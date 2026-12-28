@@ -203,5 +203,65 @@ export const photos: Photo[] = [
   "alt": "A softball batter connects with a pitch as the catcher reaches behind the plate.",
   "width": 1454,
   "height": 2400
+},
+{
+  "id": "21",
+  "title": "Golden hour portraits 1",
+  "location": "Portrait session",
+  "category": "Posed Shots",
+  "src": "/images/gallery/dsc02019.webp",
+  "alt": "A group of friends poses on a lawn overlooking the coast at sunset.",
+  "width": 1878,
+  "height": 2400
+},
+{
+  "id": "22",
+  "title": "Golden hour portraits 2",
+  "location": "Portrait session",
+  "category": "Posed Shots",
+  "src": "/images/gallery/dsc02050.webp",
+  "alt": "Friends laugh together during an outdoor group portrait session.",
+  "width": 2400,
+  "height": 2025
+},
+{
+  "id": "23",
+  "title": "Golden hour portraits 3",
+  "location": "Portrait session",
+  "category": "Posed Shots",
+  "src": "/images/gallery/dsc01792.webp",
+  "alt": "Friends hold hands across a sunlit lawn in warm evening light.",
+  "width": 1600,
+  "height": 2400
+},
+{
+  "id": "24",
+  "title": "Golden hour portraits 4",
+  "location": "Portrait session",
+  "category": "Posed Shots",
+  "src": "/images/gallery/dsc01875.webp",
+  "alt": "Friends share a candid moment on a lawn at golden hour.",
+  "width": 1982,
+  "height": 2400
+},
+{
+  "id": "25",
+  "title": "Golden hour portraits 5",
+  "location": "Portrait session",
+  "category": "Posed Shots",
+  "src": "/images/gallery/dsc01911.webp",
+  "alt": "A group of friends walks together through golden sunset light.",
+  "width": 1600,
+  "height": 2400
+},
+{
+  "id": "26",
+  "title": "Golden hour portraits 6",
+  "location": "Portrait session",
+  "category": "Posed Shots",
+  "src": "/images/gallery/dsc02337.webp",
+  "alt": "Four friends smile together while seated on a picnic blanket.",
+  "width": 1651,
+  "height": 2400
 }
 ];
