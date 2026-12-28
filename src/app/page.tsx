@@ -50,7 +50,7 @@ export default function Home() {
           </Link>
         </article>)}
         <article className="featured-entry">
-          <span className="work-index">03 / PHOTOGRAPHY</span>
+          <span className="work-index">{String(campaigns.length + 1).padStart(2, '0')} / PHOTOGRAPHY</span>
           <Link href="/photography" className="work-card group">
             <EditorialImage src={photos[0].src} alt={photos[0].alt} sizes="(max-width: 700px) 90vw, 600px" />
             <div className="work-card-heading"><h3>Through my lens</h3><ArrowUpRight size={24} /></div>
