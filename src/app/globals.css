@@ -257,3 +257,7 @@ h3 { font-size: 28px; font-weight: 400; line-height: 1.25; letter-spacing: -.03e
 @media (max-height: 680px), (prefers-reduced-motion: reduce) {
  .featured-entry { position: relative; top: auto; }
 }
+
+.hero-logo { height: auto; width: 260px; flex-basis: 260px; transform: none; }
+.hero-logo:hover { transform: none; }
+@media (max-width: 600px) { .hero-logo { width: 120px; opacity: 1; top: 16px; right: 2%; } }
