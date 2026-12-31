@@ -227,3 +227,33 @@ h3 { font-size: 28px; font-weight: 400; line-height: 1.25; letter-spacing: -.03e
 .campaign-reel { display: flex; align-items: flex-start; gap: 24px; overflow-x: auto; padding: 4px 4px 22px; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #bfc1b9 transparent; }
 .campaign-reel > figure { flex: 0 0 42%; min-width: 0; scroll-snap-align: start; }
 @media (max-width: 600px) { .campaign-reel { gap: 16px; } .campaign-reel > figure { flex-basis: 84%; } }
+
+/* Featured projects stack as the next card scrolls into view. */
+.featured-list { max-width: 1240px; padding-bottom: 70px; }
+.featured-entry { position: sticky; top: 100px; display: block; padding: 0; margin-bottom: 40px; }
+.work-card { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: clamp(28px,5vw,72px); width: 100%; min-height: 500px; padding: clamp(28px,4vw,60px); border-radius: 28px; background: #eeeee9; border: 1px solid #dfdfd8; box-shadow: 0 -8px 28px #22222208; }
+.featured-entry:nth-child(2) .work-card { background: #e9e8e3; }
+.featured-entry:nth-child(3) .work-card { background: #e5e9e8; }
+.featured-entry:nth-child(4) .work-card { background: #efebe5; }
+.work-card:hover { transform: none; color: var(--ink); box-shadow: 0 -8px 28px #22222210; }
+.work-card-copy { display: flex; flex-direction: column; align-items: flex-start; }
+.work-card .work-index { position: static; writing-mode: horizontal-tb; display: block; margin: 0 0 25px; }
+.work-card-copy h3 { font-size: clamp(32px,3.5vw,52px); line-height: 1.08; margin-bottom: 24px; }
+.work-card-copy p { color: var(--muted); font-size: 20px; line-height: 1.5; margin-bottom: 40px; }
+.work-project-link { display: inline-flex; align-items: center; gap: 14px; font-size: 20px; border-bottom: 1px solid currentColor; padding-bottom: 6px; }
+.work-project-link svg { transition: transform .2s; }
+.work-card:hover .work-project-link svg { transform: translate(3px,-3px); }
+.work-card .image-wrap { width: 100%; aspect-ratio: 1.15; border-radius: 16px; }
+.work-card:focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
+@media (max-width: 700px) {
+ .featured-entry { top: 82px; margin-bottom: 28px; }
+ .work-card { grid-template-columns: 1fr; gap: 24px; min-height: 0; padding: 24px; border-radius: 22px; }
+ .work-card .image-wrap { grid-row: 1; aspect-ratio: 1.7; border-radius: 12px; }
+ .work-card .work-index { margin-bottom: 12px; }
+ .work-card-copy h3 { font-size: 30px; margin-bottom: 14px; }
+ .work-card-copy p { font-size: 17px; line-height: 1.4; margin-bottom: 22px; }
+ .work-project-link { font-size: 18px; }
+}
+@media (max-height: 680px), (prefers-reduced-motion: reduce) {
+ .featured-entry { position: relative; top: auto; }
+}

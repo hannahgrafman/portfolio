@@ -41,23 +41,17 @@ export default function Home() {
     <section id="works" className="featured-works">
       <h2>Featured Works</h2>
       <div className="featured-list">
-        {campaigns.map((c, i) => <article className="featured-entry" key={c.slug}>
-          <span className="work-index">0{i + 1} / CAMPAIGN</span>
-          <Link href={`/campaigns/${c.slug}`} className="work-card group">
-            <EditorialImage src={c.image} alt={c.alt} sizes="(max-width: 700px) 90vw, 600px" />
-            <div className="work-card-heading"><h3>{c.title}</h3><ArrowUpRight size={24} /></div>
-            <p>{c.overview}</p>
+        {[...campaigns.map(c => ({title:c.title, description:c.overview, image:c.image, alt:c.alt, href:`/campaigns/${c.slug}`, type:'CAMPAIGN'})), {title:'Through my lens', description:'Softball action, team moments, and portraits that celebrate milestones.', image:photos[0].src, alt:photos[0].alt, href:'/photography', type:'PHOTOGRAPHY'}].map((work,i) => <article className="featured-entry" key={work.href}>
+          <Link href={work.href} className="work-card group">
+            <div className="work-card-copy">
+              <span className="work-index">{String(i+1).padStart(2,'0')} / {work.type}</span>
+              <h3>{work.title}</h3>
+              <p>{work.description}</p>
+              <span className="work-project-link">View {work.type === 'PHOTOGRAPHY' ? 'Gallery' : 'Project'} <ArrowUpRight size={22}/></span>
+            </div>
+            <EditorialImage src={work.image} alt={work.alt} sizes="(max-width: 700px) 85vw, 50vw"/>
           </Link>
         </article>)}
-        <article className="featured-entry">
-          <span className="work-index">{String(campaigns.length + 1).padStart(2, '0')} / PHOTOGRAPHY</span>
-          <Link href="/photography" className="work-card group">
-            <EditorialImage src={photos[0].src} alt={photos[0].alt} sizes="(max-width: 700px) 90vw, 600px" />
-            <div className="work-card-heading"><h3>Through my lens</h3><ArrowUpRight size={24} /></div>
-            <p>Softball action, team moments, and portraits that celebrate milestones.</p>
-            
-          </Link>
-        </article>
       </div>
     </section>
   </>;
